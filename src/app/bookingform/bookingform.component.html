@@ -1,12 +1,6 @@
-<p>Új foglalás</p>
+<h1>Új foglalás</h1>
 
 <form [formGroup]="bookingForm" (ngSubmit)="save()">
-
-  <div>
-    <label for="flatpickr" class="from-label">Dátum</label>
-    <input type="text" id="flatpickr" formControlName="dateRange" 
-    class="form-control">
-  </div>
 
   <div>
     <label for="cars" class="from-label">Autó</label>
@@ -16,6 +10,12 @@
         <option value="{{ car.id }}">{{ car.licensePlate }}</option>
       }
     </select>
+  </div>
+
+  <div>
+    <label for="flatpickr" class="from-label">Dátum</label>
+    <input type="text" id="flatpickr" formControlName="dateRange" 
+    class="form-control">
   </div>
 
   <div>

@@ -10,5 +10,4 @@ export const routes: Routes = [
   { path: 'carform', component: CarformComponent },
   { path: 'bookinglist', component: BookinglistComponent },
   { path: 'bookingform', component: BookingformComponent },
-
 ];

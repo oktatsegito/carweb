@@ -1,1 +1,34 @@
-<p>carlist works!</p>
+<h1>Járművek</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Márka</th>
+            <th>Modell</th>
+            <th>Rendszám</th>
+            <th>Év</th>
+            <th>Napi ár</th>
+            <th>Foglalások</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for(car of carList; track car.id) {
+            <tr>
+                <td>{{ car.id }}</td>
+                <td>{{ car.brand }}</td>
+                <td>{{ car.model }}</td>
+                <td>{{ car.licensePlate }}</td>
+                <td>{{ car.year }}</td>
+                <td>{{ car.dailyPrice }}</td>
+                <td>
+                    <select class="form-select">
+                        @for(booking of car.bookings; track booking.id) {
+                            <option value="{{ booking.id }}">{{ booking.startDate }} - {{ booking.endDate }}</option>
+                        }
+                    </select>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

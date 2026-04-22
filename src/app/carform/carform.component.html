@@ -1,1 +1,21 @@
-<p>carform works!</p>
+<h1>Új jármű</h1>
+
+<form [formGroup]="carForm" (ngSubmit)="save()">
+
+    <div>
+        <label for="brand" class="from-label">Márka</label>
+        <input type="text" id="brand" formControlName="brand" class="form-control">
+    </div>
+
+    <div>
+        <label for="model" class="from-label">Modell</label>
+        <input type="text" id="model" formControlName="model" class="form-control">
+    </div>
+
+    <div>
+        <label for="licensePlate" class="from-label">Rendszám</label>
+        <input type="text" id="licensePlate" formControlName="licensePlate" class="form-control">
+    </div>
+
+    <button type="submit" class="btn btn-primary mt-3">Mentés</button>
+</form>

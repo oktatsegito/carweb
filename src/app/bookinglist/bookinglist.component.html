@@ -1,1 +1,26 @@
-<p>bookinglist works!</p>
+<h1>Foglalások</h1>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Start dátum</th>
+            <th>Vég dátum</th>
+            <th>Autó az</th>
+            <th>Felhasználó</th>
+            <th>Összeg</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for(booking of bookingList; track booking.id) {
+            <tr>
+                <td>{{ booking.id }}</td>
+                <td>{{ booking.startDate }}</td>
+                <td>{{ booking.endDate }}</td>
+                <td>{{ booking.carId }}</td>
+                <td>{{ booking.userUID }}</td>
+                <td>{{ booking.totalPrice }}</td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -13,5 +13,9 @@ export class CarService {
   getCars() {
     return this.http.get(this.url);
   }
+
+  addCar(data: any) {
+    return this.http.post(this.url, data);
+  }
   
 }
